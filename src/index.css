@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: 220 89.8% 52.2%;
+  --accent: 204 92.2% 51.6%;
+  --success: 157 65.6% 44.1%;
+  --warning: 38 92.1% 55.1%;
+  --danger: 354 70.3% 58.2%;
+  --muted: 220 13.6% 46.7%;
+  --border: 220 13% 88%;
+  --surface: 0 0% 100%;
+  --background: 210 40% 96.1%;
+  --foreground: 220 85.7% 14.7%;
+}
+
+.dark {
+  --background: 220 23% 8%;
+  --surface: 220 23% 12%;
+  --foreground: 220 13% 88%;
+  --border: 220 13% 20%;
+  --muted: 220 13% 46.7%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  color: hsl(var(--foreground));
+  background: hsl(var(--background));
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+@layer base {
+  h1 {
+    @apply text-4xl font-bold;
+  }
+  h2 {
+    @apply text-3xl font-bold;
+  }
+  h3 {
+    @apply text-2xl font-bold;
+  }
+  h4 {
+    @apply text-xl font-bold;
+  }
+}
